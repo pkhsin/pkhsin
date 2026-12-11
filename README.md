@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Dr. Paul Sin.
-- 👀 Role: FinTech Partner & Blockchain Leader in Deloitte Consulting, Asia Pacific
-- 🌱 Projects: Financial Inclusion, Sustainability, CBDC
-- 📫 Email: psin@deloitte.com.hk
+- 👀 Role: CEO of Web3 / FinTech Companies, Group CTO of Listed Conglomerate, Ex-FinTech Partner & Blockchain Leader in Deloitte, Asia Pacific
+- 🌱 Projects: Financial Inclusion, Sustainability, CBDC, Specialized AI Model Development
+- 📫 Email: khsin@technologist.com
 
 <!---
 pkhsin/pkhsin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
